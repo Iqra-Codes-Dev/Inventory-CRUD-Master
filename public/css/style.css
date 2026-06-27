@@ -1,0 +1,118 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+}
+.container {
+    max-width: 900px;
+    margin: auto;
+    margin-top: 100px;
+    padding: 15px 20px;
+    border-radius: 5px;
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    align-items: center;
+}
+.header form {
+    display: flex;
+    gap: 10px;
+    flex-grow: 1;
+    max-width: 400px;
+}
+input[type="text"] {
+    flex-grow: 1;
+    padding: 8px 10px;
+    border: 1px solid #999;
+    border-radius: 4px;
+    font-size: 15px;
+}
+button {
+    background-color: #255556;
+    border: none;
+    padding: 8px 18px;
+    color: white;
+    font-weight: 600;
+    font-size: 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+/* button:hover {
+        background-color: #7d0604;
+    } */
+.add-new {
+    background-color: #255556;
+    padding: 12px 20px;
+    text-decoration: none;
+    color: white;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 15px;
+}
+.add-new:hover {
+    background-color: #1c3d3d;
+}
+table {
+    width: 90%;
+    background-color: #f8f8f8;
+    margin: 0 auto;
+}
+th,
+td {
+    border: 1px solid #255556;
+    padding: 10px 15px;
+    text-align: center;
+}
+th {
+    background-color: #255556;
+    color: white;
+    font-weight: 700;
+}
+td {
+    font-size: 15px;
+}
+.btn-edit,
+.btn-delete {
+    padding: 5px 12px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 14px;
+    margin: 0 3px;
+    border-radius: 4px;
+}
+.btn-edit {
+    background-color: #525252;
+    color: white;
+}
+.btn-delete {
+    background-color: rgb(173, 5, 5);
+    color: rgb(247, 247, 247);
+    border: 1px solid #aaa;
+}
+.g1 {
+    width: 60%;
+    text-align: center;
+    margin: 0 auto;
+    color: rgb(197, 7, 7);
+    font-weight: bold;
+    font-size: 16px;
+    margin-top: 0px;
+    padding: 8px 0;
+    border: 1px solid rgb(197, 7, 7);
+    border-radius: 5px;
+    background-color: #ffe6e6;
+}
+.g3 {
+    position: fixed;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #f8d7da;
+    color: #721c24;
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    z-index: 9999;
+}
